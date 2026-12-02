@@ -1,0 +1,32 @@
+# The request of the release of CTDirect v2.1.0, for the release workflow of CTActions.
+# Written by `release.jl facts`, completed by the agent after the human's validation, checked
+# by `release.jl request` and again by the workflow. The proposal is in .releases/v2.1.0.md.
+
+[release]
+package = "CTDirect"
+version = "2.1.0"
+kind = "stable"
+mode = "autonomous"  # supervised or autonomous: the human's choice
+requested_by = "ocots"    # the GitHub login of the person who validated the proposal
+reference = "2.0.0"
+base = "c03168886a0a7c84263009a1a91c2f75cbec2c64"
+
+[versions]
+ct_agents = "v0.5.0"
+ct_conventions = "v0.13.0"
+ctactions = "1e3c803"
+
+[facts]
+expected_version = "2.1.0"
+breaking = false
+feature = true
+rel4 = true
+rel7 = 4
+jump = "none"
+labels = ["run breakage", "run ci github-runner", "run ci kkt-runner", "run documentation", "documentation push preview"]
+
+[[review]]
+id = "compat-CTSolvers"
+what = "`[compat]` of `CTSolvers`: `0.7` → `0.7.1`"
+verdict = "covered"   # covered, added, not-user-facing
+note = "`[Unreleased]` 📦 Dependencies: CTSolvers lower bound raised to `0.7.1` (CTSolvers.jl#341), from #686."
