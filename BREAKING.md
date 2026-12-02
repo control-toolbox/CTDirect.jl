@@ -3,6 +3,13 @@
 Breaking changes in CTDirect releases, and how to migrate. Tracked from the 1.0.12
 baseline onward; see [CHANGELOG.md](CHANGELOG.md) for the full record.
 
+## Non-breaking note (Unreleased)
+
+- **Display of `DOCP`, `DOCPCache` and `ExaBuildCache`**: they now print a short tree
+  (`text/plain`) or one line instead of Julia's default display of every field. Code that
+  parsed the old output is affected; the types and their fields are unchanged. **No breaking
+  change**; no migration required.
+
 ## Non-breaking note (2.0.0)
 
 - **From `1.0.12`**: this version carries the breaking changes of `1.1.0-beta` (the

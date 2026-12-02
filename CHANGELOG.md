@@ -25,17 +25,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
   `ExaBuildCache` is shown as `ExaBuildCache(getter)`.
 
+### 🧪 Testing
+
+- Display of `DOCP`, `DOCPCache` and `ExaBuildCache`: exact output on the double
+  integrator, every collocation scheme, direct shooting, the Exa build cache, output size
+  independent of the grid, and colors.
+
 ### 📦 Dependencies
 
 - CTSolvers lower bound raised from `0.7` to `0.7.1`: the first release that keeps
   `show(docp)` of a `DiscretizedModel` short once the cache is displayed
   ([CTSolvers.jl#341](https://github.com/control-toolbox/CTSolvers.jl/pull/341)).
 
-### 🧪 Testing
+### ✅ Compatibility
 
-- Display of `DOCP`, `DOCPCache` and `ExaBuildCache`: exact output on the double
-  integrator, every collocation scheme, direct shooting, the Exa build cache, output size
-  independent of the grid, and colors.
+- **No breaking changes**: the display of `DOCP`, `DOCPCache` and `ExaBuildCache` changes,
+  the API does not. See [BREAKING.md](BREAKING.md).
 
 ## [2.0.0] - 2026-11-13
 
