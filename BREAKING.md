@@ -3,7 +3,7 @@
 Breaking changes in CTDirect releases, and how to migrate. Tracked from the 1.0.12
 baseline onward; see [CHANGELOG.md](CHANGELOG.md) for the full record.
 
-## Non-breaking note (Unreleased)
+## Non-breaking note (2.1.1)
 
 - ExaModels 0.15 is allowed alongside 0.12, and DocStringExtensions 0.10 alongside 0.9. **No breaking change**; no migration required.
 
