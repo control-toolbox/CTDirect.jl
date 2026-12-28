@@ -9,7 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### 📦 Dependencies
 
-- **ExaModels 0.15 is supported** alongside 0.12, and DocStringExtensions 0.10 alongside 0.9.
+- **ExaModels 0.15 is supported** alongside 0.12, and DocStringExtensions 0.10 alongside 0.9
+  ([#694](https://github.com/control-toolbox/CTDirect.jl/pull/694)).
 - Tests: MadNLP 0.11, MadNLPGPU 0.11 and CUDSS 1 are allowed.
 
 ### ✅ Compatibility
